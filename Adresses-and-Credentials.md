@@ -1,5 +1,9 @@
+Mosquitto MQTT Broker
+* IP-Adress: 10.43.0.77:1883
+
+*** 
+
 NodeRed
-***
 
 WebInterface
 * IP-Adress: 10.43.0.77:1880
