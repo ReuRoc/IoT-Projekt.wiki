@@ -1,12 +1,12 @@
 Mosquitto MQTT Broker
-* IP-Adress: 10.43.0.77:1883
+* IP-Adress: 172.17.0.1
 
 *** 
 
 NodeRed
 
 WebInterface
-* IP-Adress: 10.43.0.77:1880
+* IP-Adress: 10.43.0.95:1880
 * User:      admin
 * PW:        FI-Labor
 
@@ -15,4 +15,4 @@ SSH
 * PW:        FI17-Labor
 
 Dashboard
-* Host:      http://10.43.0.77:1880/ui
+* Host:      http://10.43.0.95:1880/ui
